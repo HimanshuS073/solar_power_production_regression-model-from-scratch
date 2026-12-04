@@ -79,3 +79,16 @@ for name, df in datasets.items():
 
     print("\nMost frequent interval (seconds):")
     print(difference.mode().iloc[0])
+
+    #generate time stamp in 15 min intervals for data
+    print("\nGenerating timestamps in 15-minute intervals:")
+    start_date = data["DATE_TIME"].min()
+    end_date = data["DATE_TIME"].max()  
+    generated_timestamps = pd.date_range(start=start_date, end=end_date, freq='15min')
+    print(generated_timestamps)
+    #generate time stamp in 15 min intervals for data1
+    print("\nGenerating timestamps in 15-minute intervals for Weather Data:")
+    start_date1 = data1["DATE_TIME"].min()
+    end_date1 = data1["DATE_TIME"].max()
+    generated_timestamps1 = pd.date_range(start=start_date1, end=end_date1, freq='15min')
+    print(generated_timestamps1)
