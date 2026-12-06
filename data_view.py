@@ -92,3 +92,8 @@ for name, df in datasets.items():
     end_date1 = data1["DATE_TIME"].max()
     generated_timestamps1 = pd.date_range(start=start_date1, end=end_date1, freq='15min')
     print(generated_timestamps1)
+
+
+
+    #data
+    data['DATE_TIME'].diff()
